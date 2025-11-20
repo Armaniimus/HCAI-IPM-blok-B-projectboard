@@ -1,8 +1,8 @@
 ---
 name: Milestone
 about: a milestone template
-title: ...
-labels: milestone
+title: 
+labels: Milestone
 
 ---
 # Taken
